@@ -2,7 +2,7 @@
 
 I'm Mohit, a BBA student at VSICS in Kanpur. I've researched prospects for B2B email campaigns and built tools for community projects. Right now I'm learning Python and exploring how language models work.
 
-[LinkedIn](https://www.linkedin.com/in/mohit-gurnani-965153368/) · [Illustrated essay](https://www.linkedin.com/feed/update/urn:li:activity:7538822821175631872/)
+[LinkedIn](https://www.linkedin.com/in/mohitgurnanibuilds/) · [Illustrated essay](https://www.linkedin.com/feed/update/urn:li:activity:7538822821175631872/)
 
 ## Projects
 
